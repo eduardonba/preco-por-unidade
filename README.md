@@ -50,3 +50,7 @@ node --test
 - `src/visual.js`: aparência do selo e da barra
 - `src/pagina.js`: selos, ordenação e acompanhamento da rolagem
 - `popup/`: ligar e desligar por site
+
+## Licença
+
+Criado por [eduardonba](https://github.com/eduardonba) e distribuído sob a [licença Apache 2.0](LICENSE). Você pode usar, modificar e distribuir, desde que mantenha os créditos do arquivo [NOTICE](NOTICE), inclua a licença e indique os arquivos que alterou.
